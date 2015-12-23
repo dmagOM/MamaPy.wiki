@@ -25,6 +25,7 @@ The challenge here is to make this process as simple and seamless as possible. T
 
 ## Initialising MAMA and Loading Bridges
 Typical use of MAMA is something along the lines of:
+
     mama_loadBridge(mBridge, "zmq");
     mama_open();
     ... do stuff ...
